@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+Video 1/
+*.mp4
+*.mov
+*.task
+*.tflite
+voices/
+script_short.txt
+.env
