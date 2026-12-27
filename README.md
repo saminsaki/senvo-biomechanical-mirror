@@ -18,14 +18,14 @@ Local-first, privacy-aware **Physical AI** prototype for real-time biomechanical
 ## Quickstart (Ubuntu / Linux)
 
 ```bash
-git clone [https://github.com/saminsaki/senvo-biomechanical-mirror.git](https://github.com/saminsaki/senvo-biomechanical-mirror.git)
+git clone https://github.com/saminsaki/senvo-biomechanical-mirror.git
 cd senvo-biomechanical-mirror
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 
 # Download MediaPipe Pose Landmarker Lite model
 curl -L -o pose_landmarker_lite.task \
-  [https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task](https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task)
+  https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task
 
 # Generate local voice assets and run
 python build_voices.py
