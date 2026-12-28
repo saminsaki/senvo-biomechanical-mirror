@@ -32,6 +32,23 @@ python build_voices.py
 python mirror.py
 ```
 
+## CPU Benchmark: MediaPipe vs. YOLOv8n-Pose
+
+Sequential CPU-only benchmark on Ubuntu Linux (same 150-frame webcam clip covering fast arm motion and a 90-degree sideways occlusion test, run one model at a time):
+
+| Model | Avg FPS | Avg Latency | Detection Rate |
+| :--- | :---: | :---: | :---: |
+| **MediaPipe Pose Lite** | **45.7** | **21.9 ms** | 98.7% |
+| **YOLOv8n-Pose** | 4.8 | 207.1 ms | **100.0%** |
+
+Reproduce locally:
+
+```bash
+pip install torch torchvision --index-url [https://download.pytorch.org/whl/cpu](https://download.pytorch.org/whl/cpu)
+pip install ultralytics
+python benchmarks/compare_pose_cpu.py --seconds 15
+```
+
 ## License
 
 Distributed under the MIT License. See `LICENSE` for details.

@@ -10,3 +10,4 @@ Video 1/
 voices/
 script_short.txt
 .env
+*.pt
