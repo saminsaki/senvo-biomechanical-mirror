@@ -44,7 +44,7 @@ Sequential CPU-only benchmark on Ubuntu Linux (same 150-frame webcam clip coveri
 Reproduce locally:
 
 ```bash
-pip install torch torchvision --index-url [https://download.pytorch.org/whl/cpu](https://download.pytorch.org/whl/cpu)
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 pip install ultralytics
 python benchmarks/compare_pose_cpu.py --seconds 15
 ```
