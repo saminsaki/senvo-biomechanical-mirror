@@ -3,6 +3,7 @@
 Local-first, privacy-aware **Physical AI** prototype for real-time biomechanical pose tracking, posture asymmetry alerts, and bilingual voice coaching — running 100% offline on consumer hardware (**Ubuntu / CPU-only**).
 
 - **34s Demo (YouTube Short):** [I Replaced a $5,000 AI Mirror With Python & a Webcam (Zero Cloud)](https://youtube.com/shorts/R_FKc1Hy40g)
+- **38s CPU Benchmark (YouTube Short):** [MediaPipe vs YOLOv8-Pose on Laptop CPU (9.5x Speed Gap)](https://youtube.com/shorts/G_ghP0Fmtfw)
 - **Lab Channel:** [youtube.com/@SenvoLab](https://youtube.com/@SenvoLab)
 - **Updates:** [instagram.com/senvo.ir](https://instagram.com/senvo.ir)
 
@@ -33,6 +34,8 @@ python mirror.py
 ```
 
 ## CPU Benchmark: MediaPipe vs. YOLOv8n-Pose
+
+- **Watch the 38s Split-Screen Test:** [https://youtube.com/shorts/G_ghP0Fmtfw](https://youtube.com/shorts/G_ghP0Fmtfw)
 
 Sequential CPU-only benchmark on Ubuntu Linux (same 150-frame webcam clip covering fast arm motion and a 90-degree sideways occlusion test, run one model at a time):
 
